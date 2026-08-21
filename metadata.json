@@ -1,0 +1,6 @@
+{
+  "name": "Catatan Keuangan",
+  "description": "Aplikasi catatan keuangan modern dan lengkap dengan pelacakan saldo Cash (Tunai) dan Cashless (Non-Tunai), pemasukan, pengeluaran, transfer dompet, kategori, serta ringkasan statistik interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
